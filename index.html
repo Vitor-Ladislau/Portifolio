@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Vitor Ladislau — desenvolvedor em formação, programação e automação.">
+  <title>Vitor Ladislau | Desenvolvedor em formação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="topo">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio" aria-label="Vitor Ladislau - início">VL<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a class="nav-contact" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Portfólio pessoal</p>
+        <h1>Olá, eu sou<br><span>Vitor Ladislau.</span></h1>
+        <h2>Desenvolvedor em formação <b>|</b> Programação e Automação</h2>
+        <p class="hero-description">Interessado em tecnologia, programação e automação. Gosto de transformar ideias em soluções práticas e aprender construindo projetos.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Ver meus projetos <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contato">Entrar em contato</a>
+        </div>
+        <a class="github-link" href="https://github.com/Vitor-Ladislau" target="_blank" rel="noopener noreferrer">github.com/Vitor-Ladislau ↗</a>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="assets/vitor.webp" alt="Foto de Vitor Ladislau" class="profile-photo">
+        </div>
+        <div class="photo-caption"><span>VITOR LADISLAU</span><small>Programação • Automação • Tecnologia</small></div>
+        <div class="decor decor-one"></div><div class="decor decor-two"></div>
+      </div>
+      <a class="scroll-hint" href="#sobre">ROLE PARA EXPLORAR <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="sobre">
+      <div class="section-heading"><p class="eyebrow">01 / QUEM SOU</p><h2>Sobre <span>mim</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">Sou um desenvolvedor em formação, interessado em tecnologia, programação e automação.</p>
+        <div class="about-text">
+          <p>Tenho desenvolvido projetos utilizando Python, HTML, CSS e JavaScript, buscando transformar ideias em soluções práticas, explorar novas possibilidades e aprimorar constantemente minhas habilidades.</p>
+          <p>Atualmente, também estou ampliando meus conhecimentos em banco de dados, redes, servidores, Git e GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="habilidades">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / CONHECIMENTOS</p><h2>Habilidades em <span>desenvolvimento</span></h2></div>
+        <p class="section-intro">Tecnologias e fundamentos com os quais estudo e desenvolvo meus projetos.</p>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programação e desenvolvimento de scripts.</p></article>
+          <article class="skill-card"><span class="skill-icon">&lt;/&gt;</span><h3>HTML & CSS</h3><p>Estruturação e estilização de páginas web.</p></article>
+          <article class="skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Lógica e interatividade para aplicações web.</p></article>
+          <article class="skill-card"><span class="skill-icon">Git</span><h3>Git & GitHub</h3><p>Versionamento e organização de projetos.</p></article>
+          <article class="skill-card"><span class="skill-icon">DB</span><h3>Banco de dados</h3><p>Estudando conceitos e fundamentos.</p></article>
+          <article class="skill-card"><span class="skill-icon">NET</span><h3>Redes e servidores</h3><p>Aprendendo conceitos de infraestrutura e conectividade.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experiencia">
+      <div class="section-heading"><p class="eyebrow">03 / TRAJETÓRIA</p><h2>Experiência & <span>formação</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-mark"></span>
+          <div class="timeline-content">
+            <p class="timeline-date">ATUALMENTE</p>
+            <h3>WEG — Programação e Automação</h3>
+            <p>Atuação direta com programação e lógica de programação, desenvolvendo conhecimentos no contexto de tecnologia e automação.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-mark"></span>
+          <div class="timeline-content">
+            <p class="timeline-date">EM ANDAMENTO</p>
+            <h3>Curso Técnico em Automação e Conectividade</h3>
+            <p>Formação realizada por meio do Centro WEG em parceria com o SENAI.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-mark"></span>
+          <div class="timeline-content">
+            <p class="timeline-date">EM ANDAMENTO</p>
+            <h3>Ensino Médio — 3º ano</h3>
+            <p>Ensino médio em andamento.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projetos">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / PRÁTICA</p><h2>Projetos <span>selecionados</span></h2></div>
+        <p class="section-intro">Alguns projetos e exercícios que venho desenvolvendo para praticar programação, lógica e desenvolvimento web.</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-number">01</div><p class="project-type">LÓGICA / PROGRAMAÇÃO</p>
+            <h3>Exercícios de lógica de programação</h3>
+            <p>Repositório com exercícios e práticas para desenvolver o raciocínio lógico e os fundamentos da programação.</p>
+            <div class="tags"><span>Programação</span><span>Lógica</span></div>
+            <a class="project-link" href="https://github.com/Vitor-Ladislau/Logica_de_Programacao" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02</div><p class="project-type">DESENVOLVIMENTO WEB</p>
+            <h3>CineVerse</h3>
+            <p>Catálogo de filmes com interface web, busca e recursos de interação com JavaScript.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="project-link" href="https://github.com/ViniciusRobertoLewin/Filmes" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03</div><p class="project-type">TECNOLOGIA INDUSTRIAL</p>
+            <h3>Monitor de Motores Industriais</h3>
+            <p>Projeto de estudo voltado ao monitoramento de parâmetros e informações de motores.</p>
+            <div class="tags"><span>Python</span><span>HTML</span><span>CSS</span></div>
+            <a class="project-link" href="https://github.com/Vitor-Ladislau/monitor-motores-python" target="_blank" rel="noopener noreferrer">Ver repositório <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="projects-note">Os projetos serão publicados individualmente após revisão e validação de funcionamento.</p>
+      </div>
+    </section>
+
+    
+<section class="section container contact-section" id="contato">
+  <div class="section-heading">
+      <p class="eyebrow">05 / CONTATO</p>
+      <h2>Vamos conversar<span>?</span></h2>
+  </div>
+
+  <p class="contact-copy">
+      Estou aberto a conexões, troca de conhecimentos e oportunidades
+      para continuar aprendendo e desenvolvendo projetos.
+  </p>
+
+  <div class="hero-actions">
+      <a class="button button-primary"
+         href="mailto:vitorladislau000@gmail.com">
+          Enviar e-mail ↗
+      </a>
+
+      <a class="button button-secondary"
+         href="https://www.linkedin.com/in/vitor-ladislau-urnau-5591733b0/"
+         target="_blank"
+         rel="noopener noreferrer">
+          Meu LinkedIn ↗
+      </a>
+
+      <a class="button button-secondary"
+         href="https://github.com/Vitor-Ladislau"
+         target="_blank"
+         rel="noopener noreferrer">
+          Meu GitHub ↗
+      </a>
+  </div>
+
+  <p class="contact-note">
+      E-mail: vitorladislau000@gmail.com
+  </p>
+</section>
+
